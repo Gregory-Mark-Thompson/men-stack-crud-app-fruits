@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create a Fruit</title>
+  </head>
+  <body>
+    <% allFruits.forEach (function(fruit) { %>
+       <p><a href="/fruits/<%= fruit._id %>"><%= fruit.name.charAt(0).toUpperCase() + fruit.name.slice(1) %></a>
+        <%= fruit.isReadyToEat ? " is ready to eat." : " is not ready to eat." %></p>
+    <% }) %>
+    <a href="/fruits/new">Add New Fruit</a>
+    <a href="/">Home</a>
+      </body>
+</html>
